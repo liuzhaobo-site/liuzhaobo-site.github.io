@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>刘兆波 | 学术主页</title>
-  <meta name="description" content="刘兆波，深圳大学高等研究院研究员。研究方向：控制论、计算智能、数据科学。">
+  <title>Zhaobo Liu | Academic Homepage</title>
+  <meta name="description" content="Zhaobo Liu, Research Fellow at the Institute for Advanced Study, Shenzhen University. Research interests: control theory, computational intelligence, and data science.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Source+Serif+4:wght@500;700&display=swap" rel="stylesheet">
@@ -247,7 +247,7 @@
     }
   </style>
 </head>
-<body class="lang-zh">
+<body class="lang-en">
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="#top">Zhaobo Liu</a>
@@ -259,7 +259,7 @@
         <a href="#projects"><span class="zh">项目</span><span class="en">Projects</span></a>
         <a href="#publications"><span class="zh">论文</span><span class="en">Publications</span></a>
         <a href="#awards"><span class="zh">获奖</span><span class="en">Awards</span></a>
-        <button id="langToggle" class="lang-btn" type="button">EN</button>
+        <button id="langToggle" class="lang-btn" type="button">中文</button>
       </nav>
     </div>
   </header>
@@ -278,7 +278,7 @@
           我目前任职于深圳大学高等研究院，主要研究控制论、计算智能与数据科学，关注理论分析与算法设计在复杂系统中的协同应用。
         </p>
         <p class="bio en">
-          I am currently a Research Fellow at Shenzhen University. My work focuses on cybernetics, computational intelligence, and data science, especially theory-driven algorithm design for complex systems.
+          I am currently a Research Fellow at the Institute for Advanced Study, Shenzhen University. My work focuses on cybernetics, computational intelligence, and data science, especially theory-driven algorithm design for complex systems.
         </p>
         <div class="quick-links">
           <a href="mailto:liuzhaobo@szu.edu.cn">Email</a>
@@ -516,11 +516,24 @@
       yearZh.textContent = year;
       yearEn.textContent = year;
 
+      function setLang(lang) {
+        var isZh = lang === "zh";
+        body.classList.toggle("lang-zh", isZh);
+        body.classList.toggle("lang-en", !isZh);
+        document.documentElement.lang = isZh ? "zh-CN" : "en";
+        document.title = isZh ? "刘兆波 | 学术主页" : "Zhaobo Liu | Academic Homepage";
+        btn.textContent = isZh ? "EN" : "中文";
+      }
+
+      var params = new URLSearchParams(window.location.search);
+      if (params.get("lang") === "zh") {
+        setLang("zh");
+      } else {
+        setLang("en");
+      }
+
       btn.addEventListener("click", function () {
-        var isZh = body.classList.contains("lang-zh");
-        body.classList.toggle("lang-zh", !isZh);
-        body.classList.toggle("lang-en", isZh);
-        btn.textContent = isZh ? "中文" : "EN";
+        setLang(body.classList.contains("lang-zh") ? "en" : "zh");
       });
     })();
   </script>
