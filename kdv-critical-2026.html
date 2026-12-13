@@ -1,7 +1,7 @@
 ---
 layout: null
 permalink: /kdv-critical-2026.html
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-14
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -9,12 +9,12 @@ last_modified_at: 2026-12-08
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Obstructions to local null controllability of the KdV equation at all critical lengths | Yuesheng Zhuo and Zhaobo Liu</title>
-  <meta name="description" content="Preprint by Yuesheng Zhuo and Zhaobo Liu on obstructions to local null controllability of the Korteweg-de Vries equation at all critical lengths, with PDF and Lean 4 formalization.">
+  <meta name="description" content="Preprint by Yuesheng Zhuo and Zhaobo Liu on obstructions to local null controllability of the Korteweg-de Vries equation at all critical lengths, with PDF, arXiv, and Lean 4 formalization.">
   <link rel="canonical" href="https://liuzhaobo-site.github.io/kdv-critical-2026.html">
   <meta name="robots" content="index, follow">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Obstructions to local null controllability of the KdV equation at all critical lengths">
-  <meta property="og:description" content="Preprint by Yuesheng Zhuo and Zhaobo Liu on obstructions to local null controllability of the Korteweg-de Vries equation at all critical lengths, with PDF and Lean 4 formalization.">
+  <meta property="og:description" content="Preprint by Yuesheng Zhuo and Zhaobo Liu on obstructions to local null controllability of the Korteweg-de Vries equation at all critical lengths, with PDF, arXiv, and Lean 4 formalization.">
   <meta property="og:url" content="https://liuzhaobo-site.github.io/kdv-critical-2026.html">
   <meta property="og:site_name" content="Zhaobo Liu">
   <meta name="citation_title" content="Obstructions to local null controllability of the KdV equation at all critical lengths">
@@ -23,10 +23,11 @@ last_modified_at: 2026-12-08
   <meta name="citation_author" content="Zhaobo Liu">
   <meta name="citation_author_institution" content="Shenzhen University">
   <meta name="citation_publication_date" content="2026/12/08">
+  <meta name="citation_arxiv_id" content="2612.11055">
   <meta name="citation_pdf_url" content="https://liuzhaobo-site.github.io/files/kdv-critical-2026.pdf">
   <meta name="citation_abstract_html_url" content="https://liuzhaobo-site.github.io/kdv-critical-2026.html">
   <meta name="citation_language" content="en">
-  <meta name="keywords" content="Korteweg-de Vries equation, local null controllability, critical lengths, boundary control, Lax operator, Dirichlet eigenvalues">
+  <meta name="keywords" content="Korteweg-de Vries equation, local null controllability, critical lengths, Lax operator, Dirichlet eigenvalues">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -56,16 +57,16 @@ last_modified_at: 2026-12-08
     }
   ],
   "datePublished": "2026-12-08",
-  "dateModified": "2026-12-08",
+  "dateModified": "2026-12-14",
   "creativeWorkStatus": "Preprint",
   "inLanguage": "en",
   "isAccessibleForFree": true,
-  "abstract": "This paper is devoted to the local null controllability of the Korteweg-de Vries equation on the interval (0,L) with homogeneous Dirichlet boundary conditions and a single right Neumann control in the natural energy class with L^2(0,T) inputs. We prove two nonlinear obstructions that settle the small-time local null controllability question in L^2(0,T) at every critical length L. First, for every critical length of the form L=2 pi n (n >= 1), we show that the difference between the n-th Dirichlet eigenvalue of the KdV Lax operator and 1/4 satisfies a homogeneous scalar equation along every distributional energy trajectory. It follows that arbitrarily small smooth states cannot be joined to zero in either direction in any finite time T>0, with no smallness restriction on the control. Second, for every critical length whose linearized unreachable space has real dimension at least two, we construct a single nondecreasing weighted moment, based on a zero-energy solution of the same Lax operator, yielding a uniform terminal L^2 lower bound over sufficiently short times and a fixed small L^2(0,T) control ball. Combined with known positive results, these theorems yield a complete classification of small-time and finite-time local controllability across all lengths L>0, distinguishing small-control and unrestricted controllability, and show that in the natural Sobolev endpoint scale of order s >= 0 the smallest exponent for which the obstruction holds is s=0 at every critical length.",
+  "sameAs": "https://arxiv.org/abs/2612.11055",
+  "abstract": "We study the local null controllability of the Korteweg-de Vries equation on (0,L) with homogeneous Dirichlet boundary conditions and a single right Neumann control in L^2(0,T), and prove two nonlinear obstructions that settle the small-time question at every critical length L. First, when L = 2 pi n (n >= 1), the difference between the n-th Dirichlet eigenvalue of the KdV Lax operator and 1/4 satisfies a homogeneous scalar equation along every distributional energy trajectory, so arbitrarily small smooth states cannot be joined to zero in either direction in any finite time, regardless of control size. Second, whenever the linearized unreachable space has real dimension at least two, a zero-energy solution of the same Lax operator yields a nondecreasing weighted moment and hence a uniform terminal L^2 lower bound for sufficiently short times and a fixed small L^2(0,T) control ball. Combined with known positive results, these obstructions classify small-time and finite-time local controllability for all L > 0 and extend across the Sobolev endpoint scale for every s >= 0.",
   "keywords": [
     "Korteweg-de Vries equation",
     "local null controllability",
     "critical lengths",
-    "boundary control",
     "Lax operator",
     "Dirichlet eigenvalues"
   ],
@@ -135,19 +136,21 @@ last_modified_at: 2026-12-08
       <h1 id="paper-title">Obstructions to local null controllability of the KdV equation at all critical lengths</h1>
       <p class="authors">Yuesheng Zhuo and <a href="/">Zhaobo Liu</a><sup>*</sup></p>
       <p class="affiliation">Institute for Advanced Study, Shenzhen University</p>
-      <p class="note">First posted on this website: <time datetime="2026-12-08">December 8, 2026</time>.</p>
+      <p class="note">First posted on this website: <time datetime="2026-12-08">December 8, 2026</time>. Updated: <time datetime="2026-12-14">December 14, 2026</time>.</p>
       <dl>
-        <dt>Posting date</dt><dd><time datetime="2026-12-08">8 December 2026</time></dd>
-        <dt>MSC 2020</dt><dd>93B05, 93C20, 35Q53</dd>
-        <dt>Lean 4 formalization</dt><dd><a href="https://github.com/liuzhaobo-site/kdv-all-critical-lean/releases/tag/v1.0" target="_blank" rel="noopener">github.com/liuzhaobo-site/kdv-all-critical-lean (v1.0)</a></dd>
+        <dt>Posting date</dt><dd><time datetime="2026-12-08">8 December 2026</time> (updated <time datetime="2026-12-14">14 December 2026</time>)</dd>
+        <dt>arXiv</dt><dd><a href="https://arxiv.org/abs/2612.11055" target="_blank" rel="noopener">arXiv:2612.11055</a></dd>
+        <dt>MSC 2020</dt><dd>35Q53, 93B05, 93C20</dd>
+        <dt>Lean 4 formalization</dt><dd><a href="https://github.com/liuzhaobo-site/kdv-all-critical-lean/releases/tag/v1.0.1" target="_blank" rel="noopener">github.com/liuzhaobo-site/kdv-all-critical-lean (v1.0.1)</a></dd>
       </dl>
       <div class="resources" aria-label="Paper resources">
         <a href="/files/kdv-critical-2026.pdf">Author's manuscript (PDF)</a>
-        <a href="https://github.com/liuzhaobo-site/kdv-all-critical-lean/releases/tag/v1.0" target="_blank" rel="noopener">Lean 4 formalization (v1.0)</a>
+        <a href="https://arxiv.org/abs/2612.11055" target="_blank" rel="noopener">arXiv:2612.11055</a>
+        <a href="https://github.com/liuzhaobo-site/kdv-all-critical-lean/releases/tag/v1.0.1" target="_blank" rel="noopener">Lean 4 formalization (v1.0.1)</a>
       </div>
       <section aria-labelledby="abstract-heading">
         <h2 id="abstract-heading">Abstract</h2>
-        <p class="abstract">This paper is devoted to the local null controllability of the Korteweg&ndash;de Vries equation on the interval (0, L) with homogeneous Dirichlet boundary conditions and a single right Neumann control in the natural energy class with L<sup>2</sup>(0, T) inputs. We prove two nonlinear obstructions that settle the small-time local null controllability question in L<sup>2</sup>(0, T) at every critical length L. First, for every critical length of the form L = 2&pi;n (n &ge; 1), we show that the difference between the n-th Dirichlet eigenvalue of the KdV Lax operator and 1/4 satisfies a homogeneous scalar equation along every distributional energy trajectory. It follows that arbitrarily small smooth states cannot be joined to zero in either direction in any finite time T &gt; 0, with no smallness restriction on the control. Second, for every critical length whose linearized unreachable space has real dimension at least two, we construct a single nondecreasing weighted moment, based on a zero-energy solution of the same Lax operator, yielding a uniform terminal L<sup>2</sup> lower bound over sufficiently short times and a fixed small L<sup>2</sup>(0, T) control ball. Combined with known positive results, these theorems yield a complete classification of small-time and finite-time local controllability across all lengths L &gt; 0, distinguishing small-control and unrestricted controllability, and show that in the natural Sobolev endpoint scale of order s &ge; 0 the smallest exponent for which the obstruction holds is s = 0 at every critical length.</p>
+        <p class="abstract">We study the local null controllability of the Korteweg&ndash;de Vries equation on (0, L) with homogeneous Dirichlet boundary conditions and a single right Neumann control in L<sup>2</sup>(0, T), and prove two nonlinear obstructions that settle the small-time question at every critical length L. First, when L = 2&pi;n (n &ge; 1), the difference between the n-th Dirichlet eigenvalue of the KdV Lax operator and 1/4 satisfies a homogeneous scalar equation along every distributional energy trajectory, so arbitrarily small smooth states cannot be joined to zero in either direction in any finite time, regardless of control size. Second, whenever the linearized unreachable space has real dimension at least two, a zero-energy solution of the same Lax operator yields a nondecreasing weighted moment and hence a uniform terminal L<sup>2</sup> lower bound for sufficiently short times and a fixed small L<sup>2</sup>(0, T) control ball. Combined with known positive results, these obstructions classify small-time and finite-time local controllability for all L &gt; 0 and extend across the Sobolev endpoint scale for every s &ge; 0.</p>
       </section>
       <section aria-labelledby="keywords-heading">
         <h2 id="keywords-heading">Keywords</h2>
@@ -155,16 +158,15 @@ last_modified_at: 2026-12-08
           <li>Korteweg&ndash;de Vries equation</li>
           <li>local null controllability</li>
           <li>critical lengths</li>
-          <li>boundary control</li>
           <li>Lax operator</li>
           <li>Dirichlet eigenvalues</li>
         </ul>
       </section>
       <section aria-labelledby="citation-heading">
         <h2 id="citation-heading">Citation</h2>
-        <p class="citation">Y. Zhuo and Z. Liu. (2026). Obstructions to local null controllability of the KdV equation at all critical lengths. <em>Preprint</em>, December 2026.</p>
+        <p class="citation">Y. Zhuo and Z. Liu. (2026). Obstructions to local null controllability of the KdV equation at all critical lengths. <em>Preprint</em>, arXiv:2612.11055, December 2026.</p>
       </section>
-      <p class="note">Companion Lean 4 formalization (all main results and the checks in Section 3.2) is archived at <a href="https://github.com/liuzhaobo-site/kdv-all-critical-lean/releases/tag/v1.0" target="_blank" rel="noopener">kdv-all-critical-lean (v1.0)</a>.</p>
+      <p class="note">Companion Lean 4 formalization (all main results and the checks in Section 3.2) is archived at <a href="https://github.com/liuzhaobo-site/kdv-all-critical-lean/releases/tag/v1.0.1" target="_blank" rel="noopener">kdv-all-critical-lean (v1.0.1)</a>.</p>
     </article>
   </main>
   <footer>Zhaobo Liu &middot; Shenzhen University</footer>
