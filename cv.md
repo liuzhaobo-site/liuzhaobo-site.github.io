@@ -51,7 +51,7 @@ Postdoctoral Fellow, 2020.09-2022.08
 
 ## Selected Publications (Last 5 Years)
 
-1. T. Zeng, Z. Liu*, W. Hong, W. Zhou, K. Shang, Y.-S. Ong, Z. Zhu*. Adaptive Kernel Knowledge Transfer for Evolutionary Multitasking. *IEEE Transactions on Evolutionary Computation*, Early Access, 2026.
+1. T. Zeng, Z. Liu\*, W. Hong, W. Zhou, K. Shang, Y.-S. Ong, Z. Zhu\*. Adaptive Kernel Knowledge Transfer for Evolutionary Multitasking. *IEEE Transactions on Evolutionary Computation*, Early Access, 2026.
 2. Z. Liu, C. Li*. Optimal Adaptive Output Regulation of Discrete-Time Nonlinear Stochastic Systems. *SIAM Journal on Control and Optimization*, 63(4): 2369-2396, 2025.
 3. Z. Liu, J. Yuan, H. Zhang, T. Zeng, Z. Zhu*. Optimal Linear Crossover for Mitigating Negative Transfer in Evolutionary Multitasking. *IEEE Transactions on Evolutionary Computation*, 30(1): 46-60, 2026.
 4. Z. Liu, G. Li, H. Zhang, Z. Liang, Z. Zhu*. Multifactorial Evolutionary Algorithm Based on Diffusion Gradient Descent. *IEEE Transactions on Cybernetics*, 54(7): 4267-4279, 2024.
