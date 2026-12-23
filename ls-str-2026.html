@@ -1,23 +1,23 @@
 ---
 layout: null
 permalink: /ls-str-2026.html
-last_modified_at: 2026-10-24
+last_modified_at: 2026-12-23
 ---
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LS-Based Self-Tuning Regulation with Unknown Input Gain for Arbitrary Bounded References | Zhaobo Liu</title>
-  <meta name="description" content="Zhaobo Liu&#x27;s preprint on LS-based self-tuning regulation with unknown input gain for arbitrary bounded references, with abstract, PDF and Zenodo DOI.">
+  <title>On the Global Stability and Optimality of the Unmodified LS-Based Self-Tuning Regulator with Unknown Input Gain | Zhaobo Liu</title>
+  <meta name="description" content="Zhaobo Liu&#x27;s preprint on the global stability and optimality of the unmodified LS-based self-tuning regulator with unknown input gain, with abstract, PDF, Zenodo DOI, and Lean 4 formalization.">
   <link rel="canonical" href="https://liuzhaobo-site.github.io/ls-str-2026.html">
   <meta name="robots" content="index, follow">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="LS-Based Self-Tuning Regulation with Unknown Input Gain for Arbitrary Bounded References">
-  <meta property="og:description" content="Zhaobo Liu&#x27;s preprint on LS-based self-tuning regulation with unknown input gain for arbitrary bounded references, with abstract, PDF and Zenodo DOI.">
+  <meta property="og:title" content="On the Global Stability and Optimality of the Unmodified LS-Based Self-Tuning Regulator with Unknown Input Gain">
+  <meta property="og:description" content="Zhaobo Liu&#x27;s preprint on the global stability and optimality of the unmodified LS-based self-tuning regulator with unknown input gain, with abstract, PDF, Zenodo DOI, and Lean 4 formalization.">
   <meta property="og:url" content="https://liuzhaobo-site.github.io/ls-str-2026.html">
   <meta property="og:site_name" content="Zhaobo Liu">
-  <meta name="citation_title" content="LS-Based Self-Tuning Regulation with Unknown Input Gain for Arbitrary Bounded References">
+  <meta name="citation_title" content="On the Global Stability and Optimality of the Unmodified LS-Based Self-Tuning Regulator with Unknown Input Gain">
   <meta name="citation_author" content="Zhaobo Liu">
   <meta name="citation_author_institution" content="Shenzhen University">
   <meta name="citation_publication_date" content="2026/10/24">
@@ -32,8 +32,8 @@ last_modified_at: 2026-10-24
   "@type": "ScholarlyArticle",
   "@id": "https://liuzhaobo-site.github.io/ls-str-2026.html#article",
   "url": "https://liuzhaobo-site.github.io/ls-str-2026.html",
-  "name": "LS-Based Self-Tuning Regulation with Unknown Input Gain for Arbitrary Bounded References",
-  "headline": "LS-Based Self-Tuning Regulation with Unknown Input Gain for Arbitrary Bounded References",
+  "name": "On the Global Stability and Optimality of the Unmodified LS-Based Self-Tuning Regulator with Unknown Input Gain",
+  "headline": "On the Global Stability and Optimality of the Unmodified LS-Based Self-Tuning Regulator with Unknown Input Gain",
   "author": {
     "@type": "Person",
     "name": "Zhaobo Liu",
@@ -45,12 +45,11 @@ last_modified_at: 2026-10-24
     }
   },
   "datePublished": "2026-10-24",
-  "dateModified": "2026-10-24",
-  "version": "v2",
+  "dateModified": "2026-12-23",
   "creativeWorkStatus": "Preprint",
   "inLanguage": "en",
   "isAccessibleForFree": true,
-  "abstract": "We study the LS-based self-tuning regulator with unknown input gain for arbitrary bounded references. Previous analyses using least squares estimates directly with unknown gain establish guarantees under reference information growth conditions or outside a Lebesgue null set of plant parameters. We prove almost sure stability and optimal tracking for every minimum-phase plant with at least one plant polynomial attaining its prescribed degree bound and every bounded reference, provided the recursion is well defined. No coprimeness or growth of reference information is required. The noise is a martingale difference sequence with constant positive conditional variance and a conditional moment of some order greater than two bounded uniformly in time almost surely. The regulator uses ordinary least squares estimates in certainty-equivalent control without gain adjustment or added probing. The average input and output energy remains bounded, and the average squared tracking error converges to the noise variance almost surely. Failure of optimal tracking forces large inputs. The resulting information gives a conditional probability of subsequent stability and optimal tracking bounded away from zero, contradicting convergence of the conditional failure probability to one.",
+  "abstract": "The unmodified least-squares self-tuning regulator divides by an estimated input gain that can remain incorrect despite optimal tracking. For minimum-phase plants under mild noise conditions, we analyze tracking residuals to establish global stability and asymptotic optimality for arbitrary bounded references whenever the recursion is well defined. Neither coprimeness nor persistent excitation is required. Both model orders may be overestimated. Almost surely, cumulative residual energy grows more slowly than the squared logarithm of the sample size.",
   "keywords": [
     "Stochastic adaptive control",
     "self-tuning regulation",
@@ -65,7 +64,8 @@ last_modified_at: 2026-10-24
   },
   "sameAs": [
     "https://doi.org/10.5281/zenodo.23608534",
-    "https://zenodo.org/records/23608534"
+    "https://zenodo.org/records/23608534",
+    "https://github.com/liuzhaobo-site/ls-str-lean/releases/tag/r15"
   ],
   "encoding": {
     "@type": "MediaObject",
@@ -130,24 +130,26 @@ last_modified_at: 2026-10-24
   <main>
     <article aria-labelledby="paper-title">
       <span class="badge">Preprint</span>
-      <h1 id="paper-title">LS-Based Self-Tuning Regulation with Unknown Input Gain for Arbitrary Bounded References</h1>
+      <h1 id="paper-title">On the Global Stability and Optimality of the Unmodified LS-Based Self-Tuning Regulator with Unknown Input Gain</h1>
       <p class="authors"><a href="/">Zhaobo Liu</a></p>
       <p class="affiliation">Institute for Advanced Study, Shenzhen University</p>
-      <p class="note">First posted on this website: <time datetime="2026-10-24">October 24, 2026</time>. <a href="https://github.com/liuzhaobo-site/liuzhaobo-site.github.io/actions/runs/40072106410" target="_blank" rel="noopener">[Deployment record]</a></p>
+      <p class="note">First posted on this website: <time datetime="2026-10-24">October 24, 2026</time>. Updated: <time datetime="2026-12-23">December 23, 2026</time>. <a href="https://github.com/liuzhaobo-site/liuzhaobo-site.github.io/actions/runs/40072106410" target="_blank" rel="noopener">[Deployment record]</a></p>
       <dl>
-        <dt>Zenodo metadata publication date</dt><dd><time datetime="2026-10-24">24 October 2026</time></dd>
-        <dt>Zenodo version</dt><dd>v2</dd>
+        <dt>Posting date</dt><dd><time datetime="2026-10-24">24 October 2026</time> (updated <time datetime="2026-12-23">23 December 2026</time>)</dd>
+        <dt>MSC 2020</dt><dd>93E35, 93E24, 93C40, 93E12</dd>
         <dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.23608534">10.5281/zenodo.23608534</a></dd>
         <dt>Record</dt><dd><a href="https://zenodo.org/records/23608534">Zenodo record 23608534</a></dd>
+        <dt>Lean 4 formalization</dt><dd><a href="https://github.com/liuzhaobo-site/ls-str-lean/releases/tag/r15" target="_blank" rel="noopener">github.com/liuzhaobo-site/ls-str-lean (r15)</a></dd>
       </dl>
       <div class="resources" aria-label="Paper resources">
         <a href="/files/ls-str-2026.pdf">Author's manuscript (PDF)</a>
+        <a href="https://github.com/liuzhaobo-site/ls-str-lean/releases/tag/r15" target="_blank" rel="noopener">Lean 4 formalization (r15)</a>
         <a href="https://zenodo.org/records/23608534">Zenodo record</a>
         <a href="https://doi.org/10.5281/zenodo.23608534">DOI</a>
       </div>
       <section aria-labelledby="abstract-heading">
         <h2 id="abstract-heading">Abstract</h2>
-        <p class="abstract">We study the LS-based self-tuning regulator with unknown input gain for arbitrary bounded references. Previous analyses using least squares estimates directly with unknown gain establish guarantees under reference information growth conditions or outside a Lebesgue null set of plant parameters. We prove almost sure stability and optimal tracking for every minimum-phase plant with at least one plant polynomial attaining its prescribed degree bound and every bounded reference, provided the recursion is well defined. No coprimeness or growth of reference information is required. The noise is a martingale difference sequence with constant positive conditional variance and a conditional moment of some order greater than two bounded uniformly in time almost surely. The regulator uses ordinary least squares estimates in certainty-equivalent control without gain adjustment or added probing. The average input and output energy remains bounded, and the average squared tracking error converges to the noise variance almost surely. Failure of optimal tracking forces large inputs. The resulting information gives a conditional probability of subsequent stability and optimal tracking bounded away from zero, contradicting convergence of the conditional failure probability to one.</p>
+        <p class="abstract">The unmodified least-squares self-tuning regulator divides by an estimated input gain that can remain incorrect despite optimal tracking. For minimum-phase plants under mild noise conditions, we analyze tracking residuals to establish global stability and asymptotic optimality for arbitrary bounded references whenever the recursion is well defined. Neither coprimeness nor persistent excitation is required. Both model orders may be overestimated. Almost surely, cumulative residual energy grows more slowly than the squared logarithm of the sample size.</p>
       </section>
       <section aria-labelledby="keywords-heading">
         <h2 id="keywords-heading">Keywords</h2>
@@ -161,9 +163,9 @@ last_modified_at: 2026-10-24
       </section>
       <section aria-labelledby="citation-heading">
         <h2 id="citation-heading">Citation</h2>
-        <p class="citation">Z. Liu. (2026). LS-Based Self-Tuning Regulation with Unknown Input Gain for Arbitrary Bounded References. <em>Preprint</em>, v2. <a href="https://doi.org/10.5281/zenodo.23608534">10.5281/zenodo.23608534</a>.</p>
+        <p class="citation">Z. Liu. (2026). On the Global Stability and Optimality of the Unmodified LS-Based Self-Tuning Regulator with Unknown Input Gain. <em>Preprint</em>. <a href="https://doi.org/10.5281/zenodo.23608534">10.5281/zenodo.23608534</a>.</p>
       </section>
-      <p class="note">Companion Lean 4 proof files and their verification scope are available in the <a href="https://github.com/liuzhaobo-site/ls-str-lean">formalization repository</a>.</p>
+      <p class="note">Lean 4 formalizations of the main theorem and auxiliary results, together with verification scripts, are available at <a href="https://github.com/liuzhaobo-site/ls-str-lean/releases/tag/r15" target="_blank" rel="noopener">github.com/liuzhaobo-site/ls-str-lean (r15)</a>.</p>
     </article>
   </main>
   <footer>Zhaobo Liu · Shenzhen University</footer>
